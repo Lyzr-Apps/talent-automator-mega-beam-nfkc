@@ -1,0 +1,229 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "69a084260979a277d616a0db",
+  "agent_purpose": "analyzer",
+  "description": "Returns screening questions, evaluation results with competency scores, suitability assessment, and strengths/gaps analysis",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "screening_questions": [
+        {
+          "question_id": "string",
+          "question_text": "string",
+          "competency_area": "string",
+          "expected_response_type": "string"
+        }
+      ],
+      "evaluation_results": [
+        "any"
+      ],
+      "overall_suitability_score": "number",
+      "strengths": [
+        "any"
+      ],
+      "gaps": [
+        "any"
+      ],
+      "recommendation": "string",
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "screening_questions": [
+        {
+          "question_id": "Q1",
+          "question_text": "Describe how you would design a versioned REST (or gRPC) API for a mission-critical service. Cover resource modeling, backward compatibility strategy, error semantics, pagination, idempotency, and how you would document and test the contract.",
+          "competency_area": "API Design & Contract Management",
+          "expected_response_type": "Structured narrative + concrete examples (endpoints/messages, status/error model, versioning approach)"
+        },
+        {
+          "question_id": "Q2",
+          "question_text": "You inherit an API that frequently causes breaking changes for clients. What governance and technical mechanisms would you put in place to prevent regressions (e.g., schema/contract tests, deprecation policy, API review, consumer-driven contracts)?",
+          "competency_area": "API Lifecycle, Governance & Developer Experience",
+          "expected_response_type": "Process + tooling plan with measurable controls"
+        },
+        {
+          "question_id": "Q3",
+          "question_text": "How would you design an authentication/authorization model for internal and external consumers (e.g., OAuth2/OIDC, JWT vs opaque tokens, scopes/roles, service-to-service auth, rotation, least privilege)? Include common pitfalls and mitigations.",
+          "competency_area": "API Security Architecture",
+          "expected_response_type": "Architecture proposal with threat/pitfall discussion"
+        },
+        {
+          "question_id": "Q4",
+          "question_text": "Given a high-traffic endpoint that returns aggregated data, explain how you would decide between server-side aggregation, pre-computation, caching (CDN/edge, Redis), and asynchronous workflows. What metrics and trade-offs guide your choice?",
+          "competency_area": "API Performance & Reliability",
+          "expected_response_type": "Decision framework with metrics (latency, cost, freshness, correctness)"
+        },
+        {
+          "question_id": "Q5",
+          "question_text": "A Postgres query regressed from 50ms to 2s after data growth. Walk through your step-by-step approach: what you inspect first (EXPLAIN/ANALYZE), index strategy, statistics, query rewrite, partitioning, and how you validate improvements safely.",
+          "competency_area": "Database Query Optimization (PostgreSQL)",
+          "expected_response_type": "Debugging playbook with example hypotheses and validation steps"
+        },
+        {
+          "question_id": "Q6",
+          "question_text": "Explain how you would design indexes for a table with 500M rows and mixed workloads (point lookups, range queries, sorting, and joins). Include considerations like composite indexes, index selectivity, covering indexes, write amplification, and maintenance.",
+          "competency_area": "Database Indexing & Data Modeling",
+          "expected_response_type": "Design rationale + trade-off analysis"
+        },
+        {
+          "question_id": "Q7",
+          "question_text": "Describe an approach to diagnosing and resolving database contention issues (locks, deadlocks, hot rows, connection pool saturation). What instrumentation do you rely on, and what are common fixes at schema, query, and application layers?",
+          "competency_area": "Database Concurrency & Operational Troubleshooting",
+          "expected_response_type": "Operational troubleshooting narrative with concrete remediation options"
+        },
+        {
+          "question_id": "Q8",
+          "question_text": "When would you choose denormalization, materialized views, CQRS, or an OLAP system over strict normalization? Provide a real or hypothetical example and how you keep derived data correct and up to date.",
+          "competency_area": "Data Architecture & Read/Write Optimization",
+          "expected_response_type": "Scenario-based explanation with consistency strategy"
+        },
+        {
+          "question_id": "Q9",
+          "question_text": "You need to scale a service from 1k RPS to 50k RPS with p99 latency < 200ms. Outline the architecture changes you would consider (caching, horizontal scaling, load shedding, async processing, database scaling, batching, backpressure).",
+          "competency_area": "System Scalability & Performance Engineering",
+          "expected_response_type": "Architecture plan with prioritized steps and target metrics"
+        },
+        {
+          "question_id": "Q10",
+          "question_text": "How do you design for resilience in a microservices environment? Discuss timeouts, retries, circuit breakers, bulkheads, rate limiting, idempotency, and consistency patterns (sagas/outbox) with examples.",
+          "competency_area": "Distributed Systems Reliability",
+          "expected_response_type": "Pattern-based explanation with example failure modes and mitigations"
+        },
+        {
+          "question_id": "Q11",
+          "question_text": "Explain your approach to observability for backend systems: metrics, logs, tracing, SLOs/SLIs, alerting strategy, and how you use them during incident response and capacity planning.",
+          "competency_area": "Observability, SRE Practices & Incident Response",
+          "expected_response_type": "Operational strategy with example KPIs and alerts"
+        },
+        {
+          "question_id": "Q12",
+          "question_text": "Describe how you would implement safe production changes for a high-scale backend: migrations (expand/contract), feature flags, canarying, rollbacks, and how you ensure backward/forward compatibility during deploys.",
+          "competency_area": "Scalable Delivery & Change Management",
+          "expected_response_type": "End-to-end deployment and migration strategy"
+        }
+      ],
+      "evaluation_results": [],
+      "overall_suitability_score": 0,
+      "strengths": [],
+      "gaps": [],
+      "recommendation": "Moderately Suitable",
+      "next_steps": [
+        "Collect candidate responses to the screening questions (Q1-Q12).",
+        "Score each response against the relevant competency area (0-100) using evidence-based criteria (correctness, depth, trade-off reasoning, and operational awareness).",
+        "If responses are strong, schedule a live system design interview focusing on scalability (Q9/Q10) and a database deep dive (Q5-Q7).",
+        "Run a practical exercise: optimize a slow query using EXPLAIN/ANALYZE and propose indexing + rollout plan."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Candidate Evaluation Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-26T17:39:29.524371",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "screening_questions": [
+        {
+          "question_id": "Q1",
+          "question_text": "Describe how you would design a versioned REST (or gRPC) API for a mission-critical service. Cover resource modeling, backward compatibility strategy, error semantics, pagination, idempotency, and how you would document and test the contract.",
+          "competency_area": "API Design & Contract Management",
+          "expected_response_type": "Structured narrative + concrete examples (endpoints/messages, status/error model, versioning approach)"
+        },
+        {
+          "question_id": "Q2",
+          "question_text": "You inherit an API that frequently causes breaking changes for clients. What governance and technical mechanisms would you put in place to prevent regressions (e.g., schema/contract tests, deprecation policy, API review, consumer-driven contracts)?",
+          "competency_area": "API Lifecycle, Governance & Developer Experience",
+          "expected_response_type": "Process + tooling plan with measurable controls"
+        },
+        {
+          "question_id": "Q3",
+          "question_text": "How would you design an authentication/authorization model for internal and external consumers (e.g., OAuth2/OIDC, JWT vs opaque tokens, scopes/roles, service-to-service auth, rotation, least privilege)? Include common pitfalls and mitigations.",
+          "competency_area": "API Security Architecture",
+          "expected_response_type": "Architecture proposal with threat/pitfall discussion"
+        },
+        {
+          "question_id": "Q4",
+          "question_text": "Given a high-traffic endpoint that returns aggregated data, explain how you would decide between server-side aggregation, pre-computation, caching (CDN/edge, Redis), and asynchronous workflows. What metrics and trade-offs guide your choice?",
+          "competency_area": "API Performance & Reliability",
+          "expected_response_type": "Decision framework with metrics (latency, cost, freshness, correctness)"
+        },
+        {
+          "question_id": "Q5",
+          "question_text": "A Postgres query regressed from 50ms to 2s after data growth. Walk through your step-by-step approach: what you inspect first (EXPLAIN/ANALYZE), index strategy, statistics, query rewrite, partitioning, and how you validate improvements safely.",
+          "competency_area": "Database Query Optimization (PostgreSQL)",
+          "expected_response_type": "Debugging playbook with example hypotheses and validation steps"
+        },
+        {
+          "question_id": "Q6",
+          "question_text": "Explain how you would design indexes for a table with 500M rows and mixed workloads (point lookups, range queries, sorting, and joins). Include considerations like composite indexes, index selectivity, covering indexes, write amplification, and maintenance.",
+          "competency_area": "Database Indexing & Data Modeling",
+          "expected_response_type": "Design rationale + trade-off analysis"
+        },
+        {
+          "question_id": "Q7",
+          "question_text": "Describe an approach to diagnosing and resolving database contention issues (locks, deadlocks, hot rows, connection pool saturation). What instrumentation do you rely on, and what are common fixes at schema, query, and application layers?",
+          "competency_area": "Database Concurrency & Operational Troubleshooting",
+          "expected_response_type": "Operational troubleshooting narrative with concrete remediation options"
+        },
+        {
+          "question_id": "Q8",
+          "question_text": "When would you choose denormalization, materialized views, CQRS, or an OLAP system over strict normalization? Provide a real or hypothetical example and how you keep derived data correct and up to date.",
+          "competency_area": "Data Architecture & Read/Write Optimization",
+          "expected_response_type": "Scenario-based explanation with consistency strategy"
+        },
+        {
+          "question_id": "Q9",
+          "question_text": "You need to scale a service from 1k RPS to 50k RPS with p99 latency < 200ms. Outline the architecture changes you would consider (caching, horizontal scaling, load shedding, async processing, database scaling, batching, backpressure).",
+          "competency_area": "System Scalability & Performance Engineering",
+          "expected_response_type": "Architecture plan with prioritized steps and target metrics"
+        },
+        {
+          "question_id": "Q10",
+          "question_text": "How do you design for resilience in a microservices environment? Discuss timeouts, retries, circuit breakers, bulkheads, rate limiting, idempotency, and consistency patterns (sagas/outbox) with examples.",
+          "competency_area": "Distributed Systems Reliability",
+          "expected_response_type": "Pattern-based explanation with example failure modes and mitigations"
+        },
+        {
+          "question_id": "Q11",
+          "question_text": "Explain your approach to observability for backend systems: metrics, logs, tracing, SLOs/SLIs, alerting strategy, and how you use them during incident response and capacity planning.",
+          "competency_area": "Observability, SRE Practices & Incident Response",
+          "expected_response_type": "Operational strategy with example KPIs and alerts"
+        },
+        {
+          "question_id": "Q12",
+          "question_text": "Describe how you would implement safe production changes for a high-scale backend: migrations (expand/contract), feature flags, canarying, rollbacks, and how you ensure backward/forward compatibility during deploys.",
+          "competency_area": "Scalable Delivery & Change Management",
+          "expected_response_type": "End-to-end deployment and migration strategy"
+        }
+      ],
+      "evaluation_results": [],
+      "overall_suitability_score": 0,
+      "strengths": [],
+      "gaps": [],
+      "recommendation": "Moderately Suitable",
+      "next_steps": [
+        "Collect candidate responses to the screening questions (Q1-Q12).",
+        "Score each response against the relevant competency area (0-100) using evidence-based criteria (correctness, depth, trade-off reasoning, and operational awareness).",
+        "If responses are strong, schedule a live system design interview focusing on scalability (Q9/Q10) and a database deep dive (Q5-Q7).",
+        "Run a practical exercise: optimize a slow query using EXPLAIN/ANALYZE and propose indexing + rollout plan."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Candidate Evaluation Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,101 @@
+{
+  "agent_name": "Pipeline Status Agent",
+  "agent_id": "69a084b970183593a1c94168",
+  "test_message": "Current Pipeline: 15 candidates sourced, 8 matched, 5 in screening, 3 interviews scheduled, 2 pending offer. Average time in screening: 8 days. Bottleneck: Screening stage taking 3x longer than target.",
+  "expected_purpose": "pipeline_summary",
+  "timestamp": "2026-02-26T17:40:55.560280",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "pipeline_summary": {
+        "total_candidates": 15,
+        "active_candidates": 15,
+        "total_positions": 0,
+        "open_positions": 0
+      },
+      "stage_breakdown": [
+        {
+          "stage_name": "Sourced",
+          "candidate_count": 15,
+          "avg_time_in_stage_days": 0,
+          "conversion_rate": 53.33,
+          "bottleneck_detected": false
+        },
+        {
+          "stage_name": "Matched",
+          "candidate_count": 8,
+          "avg_time_in_stage_days": 0,
+          "conversion_rate": 62.5,
+          "bottleneck_detected": false
+        },
+        {
+          "stage_name": "Screening",
+          "candidate_count": 5,
+          "avg_time_in_stage_days": 8,
+          "conversion_rate": 60,
+          "bottleneck_detected": true
+        },
+        {
+          "stage_name": "Interview Scheduled",
+          "candidate_count": 3,
+          "avg_time_in_stage_days": 0,
+          "conversion_rate": 66.67,
+          "bottleneck_detected": false
+        },
+        {
+          "stage_name": "Pending Offer",
+          "candidate_count": 2,
+          "avg_time_in_stage_days": 0,
+          "conversion_rate": 0,
+          "bottleneck_detected": false
+        }
+      ],
+      "conversion_funnel": {
+        "sourced_to_screening": 33.33,
+        "screening_to_interview": 60,
+        "interview_to_offer": 66.67,
+        "offer_to_hire": 0,
+        "overall_conversion": 0
+      },
+      "bottlenecks": [
+        {
+          "stage": "Screening",
+          "severity": "High",
+          "issue": "Average time in screening is 8 days, reported as 3x longer than the target (implied target ~2.7 days).",
+          "impact": "Delays progression to interviews, increases risk of candidate drop-off, and slows overall time-to-hire; throughput is constrained with 5 candidates stalled at screening relative to downstream capacity (3 interviews scheduled).",
+          "recommendation": "Implement a 24\u201348 hour screening SLA, add dedicated screening capacity (rotating recruiter coverage), introduce structured screen templates with scorecards, pre-book screening slots for new entrants, and automate scheduling/reminders to reduce back-and-forth."
+        }
+      ],
+      "time_to_hire_metrics": {
+        "average_days": 0,
+        "fastest_hire_days": 0,
+        "slowest_hire_days": 0,
+        "median_days": 0
+      },
+      "top_performers": [
+        "Interview stage (66.67% conversion to offer)",
+        "Matched stage (62.5% conversion to screening)"
+      ],
+      "alerts": [
+        "Screening stage is a confirmed bottleneck: 8-day average time-in-stage (~3x over target).",
+        "Sourced-to-screening conversion is relatively low (33.33%), indicating potential mismatch in sourcing quality or overly strict/slow screening gate.",
+        "Offer-to-hire conversion is unavailable (no hires provided); overall conversion to hire cannot be computed with current data."
+      ],
+      "actionable_recommendations": [
+        "Set and enforce a screening SLA (target ~2\u20133 days based on 3x-over-target note) with daily aging review for candidates >48 hours in screening.",
+        "Reduce screening cycle time: use auto-scheduling links, pre-defined time blocks, and standardized screening script + scorecard to complete decisions same-day.",
+        "Increase screening throughput: temporarily reallocate recruiter time or add a screener to clear the 5-candidate queue within 2 business days.",
+        "Improve upstream quality to raise sourced-to-screening: refine sourcing criteria/keywords, calibrate with hiring manager on must-haves, and add knockout questions to filter earlier.",
+        "Add stage exit criteria and fast feedback loop (e.g., decision within 24 hours post-screen) to prevent candidates re-entering the queue."
+      ],
+      "trend_analysis": "Pipeline volume narrows from 15 sourced to 2 pending offer. Downstream conversion from screening to offer is comparatively strong (60% to interview; 66.67% to offer), suggesting candidate quality improves once screened. The primary performance drag is time-in-stage at screening (8 days), which is likely suppressing throughput and increasing risk of attrition despite healthy later-stage conversion."
+    },
+    "metadata": {
+      "agent_name": "Pipeline Status Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"pipeline_summary\": {\n      \"total_candidates\": 15,\n      \"active_candidates\": 15,\n      \"total_positions\": 0,\n      \"open_positions\": 0\n    },\n    \"stage_breakdown\": [\n      {\n        \"stage_name\": \"Sourced\",\n        \"candidate_count\": 15,\n        \"avg_time_in_stage_days\": 0,\n        \"conversion_rate\": 53.33,\n        \"bottleneck_detected\": false\n      },\n      {\n        \"stage_name\": \"Matched\",\n        \"candidate_count\": 8,\n        \"avg_time_in_stage_days\": 0,\n        \"conversion_rate\": 62.5,\n        \"bottleneck_detected\": false\n      },\n      {\n        \"stage_name\": \"Screening\",\n        \"candidate_count\": 5,\n        \"avg_time_in_stage_days\": 8,\n        \"conversion_rate\": 60,\n        \"bottleneck_detected\": true\n      },\n      {\n        \"stage_name\": \"Interview Scheduled\",\n        \"candidate_count\": 3,\n        \"avg_time_in_stage_days\": 0,\n        \"conversion_rate\": 66.67,\n        \"bottleneck_detected\": false\n      },\n      {\n        \"stage_name\": \"Pending Offer\",\n        \"candidate_count\": 2,\n        \"avg_time_in_stage_days\": 0,\n        \"conversion_rate\": 0,\n        \"bottleneck_detected\": false\n      }\n    ],\n    \"conversion_funnel\": {\n      \"sourced_to_screening\": 33.33,\n      \"screening_to_interview\": 60,\n      \"interview_to_offer\": 66.67,\n      \"offer_to_hire\": 0,\n      \"overall_conversion\": 0\n    },\n    \"bottlenecks\": [\n      {\n        \"stage\": \"Screening\",\n        \"severity\": \"High\",\n        \"issue\": \"Average time in screening is 8 days, reported as 3x longer than the target (implied target ~2.7 days).\",\n        \"impact\": \"Delays progression to interviews, increases risk of candidate drop-off, and slows overall time-to-hire; throughput is constrained with 5 candidates stalled at screening relative to downstream capacity (3 interviews scheduled).\",\n        \"recommendation\": \"Implement a 24\u201348 hour screening SLA, add dedicated screening capacity (rotating recruiter coverage), introduce structured screen templates with scorecards, pre-book screening slots for new entrants, and automate scheduling/reminders to reduce back-and-forth.\"\n      }\n    ],\n    \"time_to_hire_metrics\": {\n      \"average_days\": 0,\n      \"fastest_hire_days\": 0,\n      \"slowest_hire_days\": 0,\n      \"median_days\": 0\n    },\n    \"top_performers\": [\n      \"Interview stage (66.67% conversion to offer)\",\n      \"Matched stage (62.5% conversion to screening)\"\n    ],\n    \"alerts\": [\n      \"Screening stage is a confirmed bottleneck: 8-day average time-in-stage (~3x over target).\",\n      \"Sourced-to-screening conversion is relatively low (33.33%), indicating potential mismatch in sourcing quality or overly strict/slow screening gate.\",\n      \"Offer-to-hire conversion is unavailable (no hires provided); overall conversion to hire cannot be computed with current data.\"\n    ],\n    \"actionable_recommendations\": [\n      \"Set and enforce a screening SLA (target ~2\u20133 days based on 3x-over-target note) with daily aging review for candidates >48 hours in screening.\",\n      \"Reduce screening cycle time: use auto-scheduling links, pre-defined time blocks, and standardized screening script + scorecard to complete decisions same-day.\",\n      \"Increase screening throughput: temporarily reallocate recruiter time or add a screener to clear the 5-candidate queue within 2 business days.\",\n      \"Improve upstream quality to raise sourced-to-screening: refine sourcing criteria/keywords, calibrate with hiring manager on must-haves, and add knockout questions to filter earlier.\",\n      \"Add stage exit criteria and fast feedback loop (e.g., decision within 24 hours post-screen) to prevent candidates re-entering the queue.\"\n    ],\n    \"trend_analysis\": \"Pipeline volume narrows from 15 sourced to 2 pending offer. Downstream conversion from screening to offer is comparatively strong (60% to interview; 66.67% to offer), suggesting candidate quality improves once screened. The primary performance drag is time-in-stage at screening (8 days), which is likely suppressing throughput and increasing risk of attrition despite healthy later-stage conversion.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Pipeline Status Agent\",\n    \"timestamp\": \"2026-02-26T00:00:00Z\"\n  }\n}"
+}

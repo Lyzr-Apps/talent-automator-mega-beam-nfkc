@@ -1,0 +1,130 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a0845220f2d8662ce27b1c",
+  "agent_purpose": "assistant",
+  "description": "Returns interview scheduling details, event information, attendee list, and email confirmation status",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "interview_scheduled": "boolean",
+      "event_details": {
+        "event_id": "string",
+        "event_title": "string",
+        "date": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "duration_minutes": "number",
+        "meeting_link": "string",
+        "location": "string"
+      },
+      "attendees": [
+        {
+          "name": "string",
+          "email": "string",
+          "role": "string",
+          "confirmation_sent": "boolean"
+        }
+      ],
+      "calendar_checked": "boolean",
+      "available_slots_found": "number",
+      "emails_sent": "number",
+      "confirmation_status": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "interview_scheduled": true,
+      "event_details": {
+        "event_id": "eb0imeu8ifle3d2jvrptag94c0",
+        "event_title": "Interview: John Doe with Alice & Bob",
+        "date": "2026-03-05",
+        "start_time": "2026-03-05T10:00:00-08:00",
+        "end_time": "2026-03-05T11:00:00-08:00",
+        "duration_minutes": 60,
+        "meeting_link": "https://meet.google.com/rdh-qqjd-ngf",
+        "location": "Online (Google Meet)"
+      },
+      "attendees": [
+        {
+          "name": "John Doe",
+          "email": "john@example.com",
+          "role": "Candidate",
+          "confirmation_sent": false
+        },
+        {
+          "name": "Alice",
+          "email": "alice@company.com",
+          "role": "Interviewer",
+          "confirmation_sent": false
+        },
+        {
+          "name": "Bob",
+          "email": "bob@company.com",
+          "role": "Interviewer",
+          "confirmation_sent": false
+        }
+      ],
+      "calendar_checked": true,
+      "available_slots_found": 1,
+      "emails_sent": 0,
+      "confirmation_status": "Pending"
+    },
+    "metadata": {
+      "agent_name": "Interview Scheduler Agent",
+      "timestamp": "2026-02-26T17:39:40Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-26T17:40:04.295448",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "interview_scheduled": true,
+      "event_details": {
+        "event_id": "eb0imeu8ifle3d2jvrptag94c0",
+        "event_title": "Interview: John Doe with Alice & Bob",
+        "date": "2026-03-05",
+        "start_time": "2026-03-05T10:00:00-08:00",
+        "end_time": "2026-03-05T11:00:00-08:00",
+        "duration_minutes": 60,
+        "meeting_link": "https://meet.google.com/rdh-qqjd-ngf",
+        "location": "Online (Google Meet)"
+      },
+      "attendees": [
+        {
+          "name": "John Doe",
+          "email": "john@example.com",
+          "role": "Candidate",
+          "confirmation_sent": false
+        },
+        {
+          "name": "Alice",
+          "email": "alice@company.com",
+          "role": "Interviewer",
+          "confirmation_sent": false
+        },
+        {
+          "name": "Bob",
+          "email": "bob@company.com",
+          "role": "Interviewer",
+          "confirmation_sent": false
+        }
+      ],
+      "calendar_checked": true,
+      "available_slots_found": 1,
+      "emails_sent": 0,
+      "confirmation_status": "Pending"
+    },
+    "metadata": {
+      "agent_name": "Interview Scheduler Agent",
+      "timestamp": "2026-02-26T17:39:40Z"
+    }
+  },
+  "test_passed": true
+}

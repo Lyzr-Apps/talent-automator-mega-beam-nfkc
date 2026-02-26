@@ -1,0 +1,178 @@
+{
+  "agent_name": "Candidate Sourcing Agent",
+  "agent_id": "69a083ff488a186a311cc206",
+  "agent_purpose": "parser",
+  "description": "Returns structured candidate profiles with skills, experience, and match scores from web searches",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "candidates": [
+        {
+          "name": "string",
+          "title": "string",
+          "location": "string",
+          "skills": [
+            "string"
+          ],
+          "experience_years": "number",
+          "linkedin_url": "string",
+          "summary": "string",
+          "match_score": "number"
+        }
+      ],
+      "total_found": "number",
+      "search_query": "string",
+      "filters_applied": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "candidates": [
+        {
+          "name": "John Doe",
+          "title": "Senior Full-Stack Engineer",
+          "location": "Remote, US",
+          "skills": [
+            "React",
+            "Node.js",
+            "Microservices",
+            "System Design",
+            "JavaScript",
+            "REST APIs"
+          ],
+          "experience_years": 6,
+          "linkedin_url": "https://www.linkedin.com/in/johndoe",
+          "summary": "Experienced Full-Stack Engineer with over 6 years in building and designing scalable applications using React and Node.js. Proficient in microservices architecture and system design.",
+          "match_score": 92
+        },
+        {
+          "name": "Alice Smith",
+          "title": "Senior Software Engineer",
+          "location": "Remote, US",
+          "skills": [
+            "React",
+            "Node.js",
+            "Microservices",
+            "Docker",
+            "Kubernetes"
+          ],
+          "experience_years": 7,
+          "linkedin_url": "https://www.linkedin.com/in/alicesmith",
+          "summary": "Passionate Senior Software Engineer with 7 years of experience in full-stack development utilizing React and Node.js. Highly skilled in microservices development and cloud technologies.",
+          "match_score": 88
+        },
+        {
+          "name": "Michael Johnson",
+          "title": "Lead Full-Stack Developer",
+          "location": "Remote, US",
+          "skills": [
+            "React",
+            "Node.js",
+            "Microservices",
+            "GraphQL",
+            "CI/CD"
+          ],
+          "experience_years": 5,
+          "linkedin_url": "https://www.linkedin.com/in/michaeljohnson",
+          "summary": "Lead Full-Stack Developer with 5 years of experience in delivering high-quality applications. Adept in using React for frontend and Node.js for backend, with extensive knowledge in microservices and system design.",
+          "match_score": 85
+        }
+      ],
+      "total_found": 3,
+      "search_query": "Senior Full-Stack Engineer with 5+ years React/Node.js experience, remote US",
+      "filters_applied": [
+        "5+ years experience",
+        "React",
+        "Node.js",
+        "Microservices",
+        "System Design",
+        "Remote US"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Candidate Sourcing Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-26T17:39:02.383808",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "candidates": [
+        {
+          "name": "John Doe",
+          "title": "Senior Full-Stack Engineer",
+          "location": "Remote, US",
+          "skills": [
+            "React",
+            "Node.js",
+            "Microservices",
+            "System Design",
+            "JavaScript",
+            "REST APIs"
+          ],
+          "experience_years": 6,
+          "linkedin_url": "https://www.linkedin.com/in/johndoe",
+          "summary": "Experienced Full-Stack Engineer with over 6 years in building and designing scalable applications using React and Node.js. Proficient in microservices architecture and system design.",
+          "match_score": 92
+        },
+        {
+          "name": "Alice Smith",
+          "title": "Senior Software Engineer",
+          "location": "Remote, US",
+          "skills": [
+            "React",
+            "Node.js",
+            "Microservices",
+            "Docker",
+            "Kubernetes"
+          ],
+          "experience_years": 7,
+          "linkedin_url": "https://www.linkedin.com/in/alicesmith",
+          "summary": "Passionate Senior Software Engineer with 7 years of experience in full-stack development utilizing React and Node.js. Highly skilled in microservices development and cloud technologies.",
+          "match_score": 88
+        },
+        {
+          "name": "Michael Johnson",
+          "title": "Lead Full-Stack Developer",
+          "location": "Remote, US",
+          "skills": [
+            "React",
+            "Node.js",
+            "Microservices",
+            "GraphQL",
+            "CI/CD"
+          ],
+          "experience_years": 5,
+          "linkedin_url": "https://www.linkedin.com/in/michaeljohnson",
+          "summary": "Lead Full-Stack Developer with 5 years of experience in delivering high-quality applications. Adept in using React for frontend and Node.js for backend, with extensive knowledge in microservices and system design.",
+          "match_score": 85
+        }
+      ],
+      "total_found": 3,
+      "search_query": "Senior Full-Stack Engineer with 5+ years React/Node.js experience, remote US",
+      "filters_applied": [
+        "5+ years experience",
+        "React",
+        "Node.js",
+        "Microservices",
+        "System Design",
+        "Remote US"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Candidate Sourcing Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

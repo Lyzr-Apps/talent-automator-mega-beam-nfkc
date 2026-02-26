@@ -1,0 +1,225 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a0846df49e0d1a9c6e082c",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes interview transcripts and produces structured evaluation reports with technical competency, communication skills, cultural fit assessments, and hiring recommendations with confidence scores",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "candidate_name": "string",
+      "position": "string",
+      "interview_date": "string",
+      "technical_competency": {
+        "score": "number",
+        "strengths": [
+          "string"
+        ],
+        "weaknesses": [
+          "string"
+        ],
+        "summary": "string"
+      },
+      "communication_skills": {
+        "score": "number",
+        "strengths": [
+          "string"
+        ],
+        "weaknesses": [
+          "string"
+        ],
+        "summary": "string"
+      },
+      "cultural_fit": {
+        "score": "number",
+        "strengths": [
+          "string"
+        ],
+        "concerns": [
+          "string"
+        ],
+        "summary": "string"
+      },
+      "hiring_recommendation": {
+        "decision": "string",
+        "confidence_score": "number",
+        "key_factors": [
+          "string"
+        ],
+        "concerns": [
+          "string"
+        ],
+        "summary": "string"
+      },
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "analysis_version": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "candidate_name": "Not specified in transcript",
+      "position": "Software Engineer (Frontend/Fullstack)",
+      "interview_date": "2025-05-15T00:00:00Z",
+      "technical_competency": {
+        "score": 85,
+        "strengths": [
+          "Excellent problem-solving skills with optimal algorithm solution",
+          "Completed coding challenge efficiently in 25 minutes",
+          "Strong understanding of React hooks and state management",
+          "Demonstrated solid grasp of fundamental programming concepts",
+          "Achieved optimal time complexity in algorithm implementation"
+        ],
+        "weaknesses": [
+          "Limited CSS/styling knowledge",
+          "Potential gap in frontend presentation layer skills"
+        ],
+        "summary": "The candidate demonstrates strong technical fundamentals with excellent algorithmic thinking and modern React development skills. The ability to solve complex problems efficiently with optimal solutions shows mature engineering capability. The weakness in CSS/styling is minor and easily addressable through learning or team support."
+      },
+      "communication_skills": {
+        "score": 88,
+        "strengths": [
+          "Clear articulation when explaining technical approach",
+          "Asked insightful and relevant questions about team practices",
+          "Demonstrated interest in collaborative processes like code reviews",
+          "Effectively communicated problem-solving methodology"
+        ],
+        "weaknesses": [
+          "Limited data on communication style under pressure or in team settings"
+        ],
+        "summary": "The candidate exhibits strong communication abilities, clearly explaining technical concepts and engaging meaningfully with interviewers. The thoughtful questions about team practices and code review processes indicate good collaborative instincts and desire to integrate well with engineering culture."
+      },
+      "cultural_fit": {
+        "score": 82,
+        "strengths": [
+          "Proactive in asking about team practices showing team-oriented mindset",
+          "Interest in code review processes indicates commitment to quality",
+          "Curiosity about collaboration suggests good team player potential",
+          "Professional demeanor throughout interview"
+        ],
+        "concerns": [
+          "Limited data on adaptability and handling feedback",
+          "No direct evidence of experience with team dynamics or conflict resolution"
+        ],
+        "summary": "The candidate shows positive indicators of cultural alignment through their interest in team practices and collaborative processes. Questions about code reviews suggest a growth mindset and appreciation for quality engineering. More interaction would help confirm full cultural compatibility."
+      },
+      "hiring_recommendation": {
+        "decision": "Hire",
+        "confidence_score": 80,
+        "key_factors": [
+          "Strong technical fundamentals with proven problem-solving ability",
+          "Efficient and optimal coding performance under timed conditions",
+          "Good communication skills and collaborative mindset",
+          "Solid React expertise relevant to likely tech stack",
+          "CSS weakness is minor and trainable"
+        ],
+        "concerns": [
+          "CSS/styling gap may require support or mentorship initially",
+          "Would benefit from additional behavioral round to assess cultural fit more thoroughly",
+          "Limited visibility into how candidate handles complex team scenarios"
+        ],
+        "summary": "This candidate presents a strong hire recommendation based on excellent technical fundamentals, efficient problem-solving, and good communication skills. The React expertise and algorithmic thinking demonstrate readiness for the role. The CSS weakness is a minor gap that can be addressed through pair programming or focused learning. The insightful questions about team practices suggest good cultural alignment. Recommend moving forward with an offer, potentially with a follow-up conversation with team members to confirm cultural fit."
+      },
+      "next_steps": [
+        "Proceed with offer preparation",
+        "Consider optional team meet-and-greet to validate cultural fit",
+        "Plan onboarding support for CSS/styling skill development",
+        "Conduct reference checks to confirm work style and collaboration",
+        "Discuss growth opportunities in frontend presentation layer skills"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Interview Analysis Agent",
+      "timestamp": "2025-05-15T10:30:00Z",
+      "analysis_version": "1.0"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-26T17:47:43.767300",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "candidate_name": "Not specified in transcript",
+      "position": "Software Engineer (Frontend/Fullstack)",
+      "interview_date": "2025-05-15T00:00:00Z",
+      "technical_competency": {
+        "score": 85,
+        "strengths": [
+          "Excellent problem-solving skills with optimal algorithm solution",
+          "Completed coding challenge efficiently in 25 minutes",
+          "Strong understanding of React hooks and state management",
+          "Demonstrated solid grasp of fundamental programming concepts",
+          "Achieved optimal time complexity in algorithm implementation"
+        ],
+        "weaknesses": [
+          "Limited CSS/styling knowledge",
+          "Potential gap in frontend presentation layer skills"
+        ],
+        "summary": "The candidate demonstrates strong technical fundamentals with excellent algorithmic thinking and modern React development skills. The ability to solve complex problems efficiently with optimal solutions shows mature engineering capability. The weakness in CSS/styling is minor and easily addressable through learning or team support."
+      },
+      "communication_skills": {
+        "score": 88,
+        "strengths": [
+          "Clear articulation when explaining technical approach",
+          "Asked insightful and relevant questions about team practices",
+          "Demonstrated interest in collaborative processes like code reviews",
+          "Effectively communicated problem-solving methodology"
+        ],
+        "weaknesses": [
+          "Limited data on communication style under pressure or in team settings"
+        ],
+        "summary": "The candidate exhibits strong communication abilities, clearly explaining technical concepts and engaging meaningfully with interviewers. The thoughtful questions about team practices and code review processes indicate good collaborative instincts and desire to integrate well with engineering culture."
+      },
+      "cultural_fit": {
+        "score": 82,
+        "strengths": [
+          "Proactive in asking about team practices showing team-oriented mindset",
+          "Interest in code review processes indicates commitment to quality",
+          "Curiosity about collaboration suggests good team player potential",
+          "Professional demeanor throughout interview"
+        ],
+        "concerns": [
+          "Limited data on adaptability and handling feedback",
+          "No direct evidence of experience with team dynamics or conflict resolution"
+        ],
+        "summary": "The candidate shows positive indicators of cultural alignment through their interest in team practices and collaborative processes. Questions about code reviews suggest a growth mindset and appreciation for quality engineering. More interaction would help confirm full cultural compatibility."
+      },
+      "hiring_recommendation": {
+        "decision": "Hire",
+        "confidence_score": 80,
+        "key_factors": [
+          "Strong technical fundamentals with proven problem-solving ability",
+          "Efficient and optimal coding performance under timed conditions",
+          "Good communication skills and collaborative mindset",
+          "Solid React expertise relevant to likely tech stack",
+          "CSS weakness is minor and trainable"
+        ],
+        "concerns": [
+          "CSS/styling gap may require support or mentorship initially",
+          "Would benefit from additional behavioral round to assess cultural fit more thoroughly",
+          "Limited visibility into how candidate handles complex team scenarios"
+        ],
+        "summary": "This candidate presents a strong hire recommendation based on excellent technical fundamentals, efficient problem-solving, and good communication skills. The React expertise and algorithmic thinking demonstrate readiness for the role. The CSS weakness is a minor gap that can be addressed through pair programming or focused learning. The insightful questions about team practices suggest good cultural alignment. Recommend moving forward with an offer, potentially with a follow-up conversation with team members to confirm cultural fit."
+      },
+      "next_steps": [
+        "Proceed with offer preparation",
+        "Consider optional team meet-and-greet to validate cultural fit",
+        "Plan onboarding support for CSS/styling skill development",
+        "Conduct reference checks to confirm work style and collaboration",
+        "Discuss growth opportunities in frontend presentation layer skills"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Interview Analysis Agent",
+      "timestamp": "2025-05-15T10:30:00Z",
+      "analysis_version": "1.0"
+    }
+  },
+  "test_passed": true
+}

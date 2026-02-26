@@ -1,0 +1,110 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a084120979a277d616a0d9",
+  "agent_purpose": "analyzer",
+  "description": "Returns ranked candidates with multi-dimensional scoring, strengths/gaps analysis, and match recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "ranked_candidates": [
+        {
+          "candidate_id": "string",
+          "candidate_name": "string",
+          "overall_score": "number",
+          "skills_alignment_score": "number",
+          "experience_relevance_score": "number",
+          "cultural_fit_score": "number",
+          "ranking_position": "number",
+          "strengths": [
+            "string"
+          ],
+          "gaps": [
+            "string"
+          ],
+          "recommendation": "string"
+        }
+      ],
+      "total_evaluated": "number",
+      "job_requirements_matched": "number",
+      "top_candidate": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "ranked_candidates": [
+        {
+          "candidate_id": "candidate_1",
+          "candidate_name": "Candidate 1",
+          "overall_score": 88,
+          "skills_alignment_score": 90,
+          "experience_relevance_score": 87,
+          "cultural_fit_score": 80,
+          "ranking_position": 1,
+          "strengths": [
+            "Expert-level React and Node.js alignment with core job requirements",
+            "Proficient with GraphQL, matching required API/query layer experience",
+            "Relevant AWS exposure via serverless (Lambda) and DynamoDB, applicable to common AWS architectures",
+            "6 years of full-stack experience suggests ability to own features end-to-end across frontend and backend"
+          ],
+          "gaps": [
+            "AWS depth appears limited to specific services; broader AWS experience (IAM, VPC, CloudWatch, CI/CD, ECS/EKS, RDS) not evidenced",
+            "No explicit mention of production-scale AWS operations, security, observability, or infrastructure-as-code (Terraform/CloudFormation/CDK)",
+            "Cultural fit signals not provided (collaboration style, communication, mentorship, ownership), limiting confidence in this dimension"
+          ],
+          "recommendation": "Good Match"
+        }
+      ],
+      "total_evaluated": 1,
+      "job_requirements_matched": 4,
+      "top_candidate": "Candidate 1"
+    },
+    "metadata": {
+      "agent_name": "Candidate Matching Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-26T17:39:08.130580",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "ranked_candidates": [
+        {
+          "candidate_id": "candidate_1",
+          "candidate_name": "Candidate 1",
+          "overall_score": 88,
+          "skills_alignment_score": 90,
+          "experience_relevance_score": 87,
+          "cultural_fit_score": 80,
+          "ranking_position": 1,
+          "strengths": [
+            "Expert-level React and Node.js alignment with core job requirements",
+            "Proficient with GraphQL, matching required API/query layer experience",
+            "Relevant AWS exposure via serverless (Lambda) and DynamoDB, applicable to common AWS architectures",
+            "6 years of full-stack experience suggests ability to own features end-to-end across frontend and backend"
+          ],
+          "gaps": [
+            "AWS depth appears limited to specific services; broader AWS experience (IAM, VPC, CloudWatch, CI/CD, ECS/EKS, RDS) not evidenced",
+            "No explicit mention of production-scale AWS operations, security, observability, or infrastructure-as-code (Terraform/CloudFormation/CDK)",
+            "Cultural fit signals not provided (collaboration style, communication, mentorship, ownership), limiting confidence in this dimension"
+          ],
+          "recommendation": "Good Match"
+        }
+      ],
+      "total_evaluated": 1,
+      "job_requirements_matched": 4,
+      "top_candidate": "Candidate 1"
+    },
+    "metadata": {
+      "agent_name": "Candidate Matching Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "test_passed": true
+}

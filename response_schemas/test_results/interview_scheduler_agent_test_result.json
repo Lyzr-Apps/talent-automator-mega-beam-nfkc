@@ -1,0 +1,54 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a0845220f2d8662ce27b1c",
+  "test_message": "Schedule interview for candidate John Doe (john@example.com) with interviewers alice@company.com and bob@company.com. Preferred dates: March 5-7, 2026. Duration: 60 minutes. Timezone: PST.",
+  "expected_purpose": "scheduling",
+  "timestamp": "2026-02-26T17:40:04.294010",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "interview_scheduled": true,
+      "event_details": {
+        "event_id": "eb0imeu8ifle3d2jvrptag94c0",
+        "event_title": "Interview: John Doe with Alice & Bob",
+        "date": "2026-03-05",
+        "start_time": "2026-03-05T10:00:00-08:00",
+        "end_time": "2026-03-05T11:00:00-08:00",
+        "duration_minutes": 60,
+        "meeting_link": "https://meet.google.com/rdh-qqjd-ngf",
+        "location": "Online (Google Meet)"
+      },
+      "attendees": [
+        {
+          "name": "John Doe",
+          "email": "john@example.com",
+          "role": "Candidate",
+          "confirmation_sent": false
+        },
+        {
+          "name": "Alice",
+          "email": "alice@company.com",
+          "role": "Interviewer",
+          "confirmation_sent": false
+        },
+        {
+          "name": "Bob",
+          "email": "bob@company.com",
+          "role": "Interviewer",
+          "confirmation_sent": false
+        }
+      ],
+      "calendar_checked": true,
+      "available_slots_found": 1,
+      "emails_sent": 0,
+      "confirmation_status": "Pending"
+    },
+    "metadata": {
+      "agent_name": "Interview Scheduler Agent",
+      "timestamp": "2026-02-26T17:39:40Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"interview_scheduled\": true,\n    \"event_details\": {\n      \"event_id\": \"eb0imeu8ifle3d2jvrptag94c0\",\n      \"event_title\": \"Interview: John Doe with Alice & Bob\",\n      \"date\": \"2026-03-05\",\n      \"start_time\": \"2026-03-05T10:00:00-08:00\",\n      \"end_time\": \"2026-03-05T11:00:00-08:00\",\n      \"duration_minutes\": 60,\n      \"meeting_link\": \"https://meet.google.com/rdh-qqjd-ngf\",\n      \"location\": \"Online (Google Meet)\"\n    },\n    \"attendees\": [\n      {\n        \"name\": \"John Doe\",\n        \"email\": \"john@example.com\",\n        \"role\": \"Candidate\",\n        \"confirmation_sent\": false\n      },\n      {\n        \"name\": \"Alice\",\n        \"email\": \"alice@company.com\",\n        \"role\": \"Interviewer\",\n        \"confirmation_sent\": false\n      },\n      {\n        \"name\": \"Bob\",\n        \"email\": \"bob@company.com\",\n        \"role\": \"Interviewer\",\n        \"confirmation_sent\": false\n      }\n    ],\n    \"calendar_checked\": true,\n    \"available_slots_found\": 1,\n    \"emails_sent\": 0,\n    \"confirmation_status\": \"Pending\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Interview Scheduler Agent\",\n    \"timestamp\": \"2026-02-26T17:39:40Z\"\n  }\n}"
+}

@@ -1,0 +1,45 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a084120979a277d616a0d9",
+  "test_message": "Job Requirements: React, Node.js, GraphQL, AWS. Candidate Profile: 6 years full-stack, expert in React/Node, proficient GraphQL, familiar with AWS Lambda and DynamoDB.",
+  "expected_purpose": "matching",
+  "timestamp": "2026-02-26T17:39:08.129934",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "ranked_candidates": [
+        {
+          "candidate_id": "candidate_1",
+          "candidate_name": "Candidate 1",
+          "overall_score": 88,
+          "skills_alignment_score": 90,
+          "experience_relevance_score": 87,
+          "cultural_fit_score": 80,
+          "ranking_position": 1,
+          "strengths": [
+            "Expert-level React and Node.js alignment with core job requirements",
+            "Proficient with GraphQL, matching required API/query layer experience",
+            "Relevant AWS exposure via serverless (Lambda) and DynamoDB, applicable to common AWS architectures",
+            "6 years of full-stack experience suggests ability to own features end-to-end across frontend and backend"
+          ],
+          "gaps": [
+            "AWS depth appears limited to specific services; broader AWS experience (IAM, VPC, CloudWatch, CI/CD, ECS/EKS, RDS) not evidenced",
+            "No explicit mention of production-scale AWS operations, security, observability, or infrastructure-as-code (Terraform/CloudFormation/CDK)",
+            "Cultural fit signals not provided (collaboration style, communication, mentorship, ownership), limiting confidence in this dimension"
+          ],
+          "recommendation": "Good Match"
+        }
+      ],
+      "total_evaluated": 1,
+      "job_requirements_matched": 4,
+      "top_candidate": "Candidate 1"
+    },
+    "metadata": {
+      "agent_name": "Candidate Matching Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"ranked_candidates\": [\n      {\n        \"candidate_id\": \"candidate_1\",\n        \"candidate_name\": \"Candidate 1\",\n        \"overall_score\": 88,\n        \"skills_alignment_score\": 90,\n        \"experience_relevance_score\": 87,\n        \"cultural_fit_score\": 80,\n        \"ranking_position\": 1,\n        \"strengths\": [\n          \"Expert-level React and Node.js alignment with core job requirements\",\n          \"Proficient with GraphQL, matching required API/query layer experience\",\n          \"Relevant AWS exposure via serverless (Lambda) and DynamoDB, applicable to common AWS architectures\",\n          \"6 years of full-stack experience suggests ability to own features end-to-end across frontend and backend\"\n        ],\n        \"gaps\": [\n          \"AWS depth appears limited to specific services; broader AWS experience (IAM, VPC, CloudWatch, CI/CD, ECS/EKS, RDS) not evidenced\",\n          \"No explicit mention of production-scale AWS operations, security, observability, or infrastructure-as-code (Terraform/CloudFormation/CDK)\",\n          \"Cultural fit signals not provided (collaboration style, communication, mentorship, ownership), limiting confidence in this dimension\"\n        ],\n        \"recommendation\": \"Good Match\"\n      }\n    ],\n    \"total_evaluated\": 1,\n    \"job_requirements_matched\": 4,\n    \"top_candidate\": \"Candidate 1\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Candidate Matching Agent\",\n    \"timestamp\": \"2026-02-26T00:00:00Z\"\n  }\n}"
+}

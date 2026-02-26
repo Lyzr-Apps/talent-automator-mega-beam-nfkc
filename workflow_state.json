@@ -1,0 +1,26 @@
+{
+  "workflow_name": "RecruitAI",
+  "status": "completed",
+  "total_agents": 7,
+  "agents_created": 7,
+  "agent_ids": {
+    "candidate_sourcing_agent": "69a083ff488a186a311cc206",
+    "candidate_matching_agent": "69a084120979a277d616a0d9",
+    "candidate_evaluation_agent": "69a084260979a277d616a0db",
+    "interview_scheduler_agent": "69a0845220f2d8662ce27b1c",
+    "interview_analysis_agent": "69a0846df49e0d1a9c6e082c",
+    "compensation_negotiation_agent": "69a084893d0251310374007e",
+    "pipeline_status_agent": "69a084b970183593a1c94168"
+  },
+  "response_schemas_saved": [
+    "candidate_sourcing_agent_response.json",
+    "candidate_matching_agent_response.json",
+    "candidate_evaluation_agent_response.json",
+    "interview_scheduler_agent_response.json",
+    "interview_analysis_agent_response.json",
+    "compensation_negotiation_agent_response.json",
+    "pipeline_status_agent_response.json"
+  ],
+  "workflow_type": "Multiple Independent Agents",
+  "last_updated": "2026-02-26T00:00:00Z"
+}

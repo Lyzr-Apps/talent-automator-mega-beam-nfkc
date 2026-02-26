@@ -1,0 +1,181 @@
+{
+  "workflow_name": "RecruitAI",
+  "workflow_type": "Multiple Independent Agents",
+  "description": "AI-powered recruitment workflow with 7 independent agents for candidate sourcing, matching, evaluation, scheduling, analysis, compensation, and pipeline analytics",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Action",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 400 }
+    },
+    {
+      "id": "candidate_sourcing",
+      "type": "Agent",
+      "label": "Candidate Sourcing Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a083ff488a186a311cc206",
+      "position": { "x": 400, "y": 100 }
+    },
+    {
+      "id": "candidate_matching",
+      "type": "Agent",
+      "label": "Candidate Matching Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a084120979a277d616a0d9",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "candidate_evaluation",
+      "type": "Agent",
+      "label": "Candidate Evaluation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a084260979a277d616a0db",
+      "position": { "x": 400, "y": 300 }
+    },
+    {
+      "id": "interview_scheduler",
+      "type": "Agent",
+      "label": "Interview Scheduler Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a0845220f2d8662ce27b1c",
+      "position": { "x": 400, "y": 400 }
+    },
+    {
+      "id": "interview_analysis",
+      "type": "Agent",
+      "label": "Interview Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a0846df49e0d1a9c6e082c",
+      "position": { "x": 400, "y": 500 }
+    },
+    {
+      "id": "compensation_negotiation",
+      "type": "Agent",
+      "label": "Compensation Negotiation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a084893d0251310374007e",
+      "position": { "x": 400, "y": 600 }
+    },
+    {
+      "id": "pipeline_status",
+      "type": "Agent",
+      "label": "Pipeline Status Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a084b970183593a1c94168",
+      "position": { "x": 400, "y": 700 }
+    },
+    {
+      "id": "output_result",
+      "type": "Output",
+      "label": "Result",
+      "nodeCategory": "end",
+      "position": { "x": 700, "y": 400 }
+    }
+  ],
+  "edges": [
+    { "source": "user_input", "target": "candidate_sourcing" },
+    { "source": "user_input", "target": "candidate_matching" },
+    { "source": "user_input", "target": "candidate_evaluation" },
+    { "source": "user_input", "target": "interview_scheduler" },
+    { "source": "user_input", "target": "interview_analysis" },
+    { "source": "user_input", "target": "compensation_negotiation" },
+    { "source": "user_input", "target": "pipeline_status" },
+    { "source": "candidate_sourcing", "target": "output_result" },
+    { "source": "candidate_matching", "target": "output_result" },
+    { "source": "candidate_evaluation", "target": "output_result" },
+    { "source": "interview_scheduler", "target": "output_result" },
+    { "source": "interview_analysis", "target": "output_result" },
+    { "source": "compensation_negotiation", "target": "output_result" },
+    { "source": "pipeline_status", "target": "output_result" }
+  ],
+  "agents": [
+    {
+      "agent_id": "69a083ff488a186a311cc206",
+      "name": "Candidate Sourcing Agent",
+      "type": "Independent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "trigger": "Source Candidates button on Job Setup Screen",
+      "description": "Searches the web for candidate profiles matching job descriptions, extracts relevant professional information, and compiles a structured shortlist of potential candidates with key qualifications",
+      "tools": ["Perplexity web search"]
+    },
+    {
+      "agent_id": "69a084120979a277d616a0d9",
+      "name": "Candidate Matching Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2",
+      "temperature": 0.3,
+      "top_p": 1,
+      "trigger": "Match & Rank button on Sourced Candidates Screen",
+      "description": "Performs semantic analysis to score and rank sourced candidates against job requirements, evaluating skills alignment, experience relevance, and cultural fit indicators to produce a prioritized candidate ranking",
+      "tools": []
+    },
+    {
+      "agent_id": "69a084260979a277d616a0db",
+      "name": "Candidate Evaluation Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "trigger": "Start Screening button on Candidate Profile",
+      "description": "Generates role-specific screening questions, evaluates candidate responses against competency frameworks, and produces structured suitability scores with strengths/gaps analysis",
+      "tools": []
+    },
+    {
+      "agent_id": "69a0845220f2d8662ce27b1c",
+      "name": "Interview Scheduler Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "trigger": "Schedule Interviews button on Candidate Pipeline",
+      "description": "Checks calendar availability, creates interview events with meeting links, and sends confirmation/reminder emails to candidates and interviewers with zero manual coordination",
+      "tools": ["Google Calendar", "Gmail"]
+    },
+    {
+      "agent_id": "69a0846df49e0d1a9c6e082c",
+      "name": "Interview Analysis Agent",
+      "type": "Independent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "trigger": "Analyze Interview button on Interview Complete Screen",
+      "description": "Analyzes interview transcripts and notes to produce structured, unbiased evaluation reports covering technical competency, communication skills, cultural fit, and hiring recommendation with confidence scores",
+      "tools": []
+    },
+    {
+      "agent_id": "69a084893d0251310374007e",
+      "name": "Compensation Negotiation Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "trigger": "Negotiate Offer button on Offer Stage Screen",
+      "description": "Generates salary negotiation strategies within defined budget bands, drafts offer communications, models counter-offer scenarios, and recommends optimal compensation packages balancing candidate expectations with organizational constraints",
+      "tools": []
+    },
+    {
+      "agent_id": "69a084b970183593a1c94168",
+      "name": "Pipeline Status Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2",
+      "temperature": 0.3,
+      "top_p": 1,
+      "trigger": "Get Pipeline Summary button on Dashboard",
+      "description": "Analyzes current pipeline data across all stages and generates AI-powered summary reports highlighting bottlenecks, time-in-stage metrics, conversion rates, and actionable recommendations for pipeline optimization",
+      "tools": []
+    }
+  ],
+  "created_at": "2026-02-26T00:00:00Z",
+  "updated_at": "2026-02-26T00:00:00Z"
+}

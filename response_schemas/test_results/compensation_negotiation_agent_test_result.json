@@ -1,0 +1,94 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a084893d0251310374007e",
+  "test_message": "Budget Range: $140k-$160k. Candidate Current Salary: $135k. Candidate Expectations: $155k-$165k. Role: Senior Engineer in high-cost market.",
+  "expected_purpose": "negotiation",
+  "timestamp": "2026-02-26T17:40:41.047305",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "recommended_offer": {
+        "base_salary": 156000,
+        "signing_bonus": 10000,
+        "equity_value": 12000,
+        "total_compensation": 178000,
+        "benefits_summary": "Comprehensive medical/dental/vision; 401(k) with company match; annual performance bonus eligibility (if applicable); generous PTO and paid holidays; flexible/hybrid work options (as role permits); home office/commuter support (as applicable); professional development budget; standard employee wellness benefits."
+      },
+      "budget_constraints": {
+        "minimum_offer": 140000,
+        "maximum_offer": 160000,
+        "budget_band": "Base salary band $140,000-$160,000 (high-cost market)"
+      },
+      "negotiation_strategy": {
+        "opening_position": "Open with a base of $156,000 (credible in a high-cost market and close to expectations) plus a $10,000 signing bonus and meaningful equity to bridge toward the candidate\u2019s target while keeping base within band. Anchor on total compensation and growth path (performance review cycle, promotion criteria, and salary progression).",
+        "fallback_positions": [
+          "If the candidate insists on $160,000 base: move base to $160,000 and reduce signing bonus to $5,000 while maintaining equity ($12,000) to stay cost-controlled.",
+          "If the candidate pushes beyond band (e.g., $165,000 base): hold base at $160,000, increase signing bonus up to $15,000 (one-time) and/or increase equity value up to $18,000, paired with a 6-month comp review tied to defined milestones.",
+          "If the candidate prioritizes guaranteed cash: keep base at $158,000-$160,000 and shift more value into a larger signing bonus (up to $15,000) rather than increasing equity."
+        ],
+        "non_monetary_incentives": [
+          "6-month compensation review tied to clear performance milestones",
+          "Title calibration (e.g., Senior Engineer II) if leveling supports it",
+          "Flexible/hybrid schedule or remote days (where feasible)",
+          "Professional development budget (courses, certifications, conferences)",
+          "Home office stipend or equipment of choice",
+          "Extra PTO days or a planned PTO grant after 6\u201312 months",
+          "Defined growth plan with promotion criteria and mentorship"
+        ],
+        "negotiation_levers": [
+          "One-time signing bonus (does not affect salary band compounding)",
+          "Equity grant size/refresh schedule",
+          "Level/title (if aligned with internal leveling)",
+          "Timing of performance/comp review (6 months vs annual cycle)",
+          "Start date flexibility and onboarding support",
+          "Scope/role design (tech lead opportunities, project ownership)"
+        ]
+      },
+      "counter_offer_scenarios": [
+        {
+          "scenario_name": "Candidate asks for $165,000 base",
+          "candidate_request": 165000,
+          "recommended_response": "Reaffirm excitement and explain base band maximum is $160,000 for this level in this market. Offer to meet at $160,000 base and bridge the gap with a one-time signing bonus and additional equity, plus a 6-month compensation review tied to agreed deliverables.",
+          "counter_offer_value": 160000,
+          "probability_of_acceptance": 62
+        },
+        {
+          "scenario_name": "Candidate asks for $160,000 base (top of band)",
+          "candidate_request": 160000,
+          "recommended_response": "Agree to $160,000 base contingent on closing quickly; keep equity strong and adjust signing bonus modestly. Emphasize total comp, impact, and near-term review cycle.",
+          "counter_offer_value": 160000,
+          "probability_of_acceptance": 78
+        },
+        {
+          "scenario_name": "Candidate asks for $155,000 base and higher signing bonus",
+          "candidate_request": 155000,
+          "recommended_response": "Accept $155,000 base and increase the signing bonus to close quickly (within policy), keeping equity intact. Position this as maximizing guaranteed first-year value while preserving long-term upside.",
+          "counter_offer_value": 155000,
+          "probability_of_acceptance": 85
+        },
+        {
+          "scenario_name": "Candidate asks to match expectations on total cash in year 1",
+          "candidate_request": 165000,
+          "recommended_response": "If they frame it as first-year cash, keep base within band (e.g., $158,000-$160,000) and use a one-time signing bonus to bring year-1 cash closer to their target, alongside a 6-month review for base adjustment based on performance.",
+          "counter_offer_value": 160000,
+          "probability_of_acceptance": 72
+        }
+      ],
+      "offer_letter_draft": "Hi [Candidate Name],\n\nWe\u2019re excited to extend an offer for the Senior Engineer position based in [Location]. We believe your experience and strengths will have an immediate impact on our team.\n\nOffer Summary:\n\u2022 Position: Senior Engineer\n\u2022 Base Salary: $156,000 per year (paid in accordance with our standard payroll schedule)\n\u2022 Signing Bonus: $10,000 (paid in the first payroll cycle following your start date, subject to standard repayment terms if you leave within an agreed period)\n\u2022 Equity: $12,000 in company equity (grant details, vesting schedule, and plan terms provided in the equity documents)\n\u2022 Benefits: Comprehensive medical/dental/vision coverage, 401(k) with company match, paid time off and holidays, and professional development support, per company policies.\n\nWe\u2019re enthusiastic about the opportunity for you to join and grow with us. Please let us know if you\u2019d like to discuss any aspect of the offer\u2014our goal is to put together a package that works well for you and aligns with our compensation framework.\n\nSincerely,\n[Your Name]\n[Title]\n[Company]\n[Contact Information]",
+      "market_comparison": {
+        "market_average": 160000,
+        "percentile_rank": "50th-60th percentile for Senior Engineer in high-cost markets (base salary)",
+        "competitiveness": "At Market"
+      },
+      "risk_assessment": "Moderate risk: candidate expectations ($155k-$165k) slightly exceed the top of the base band. Risk is highest if the candidate anchors on $165k base rather than total compensation. Mitigation: lead with a near-top-of-band base, add a meaningful signing bonus and equity, and offer a 6-month comp review with explicit milestones. Ensure internal equity by keeping base within $140k-$160k and using one-time/variable components to close gaps.",
+      "recommendation": "Lead with $156,000 base + $10,000 signing bonus + $12,000 equity to land near the candidate\u2019s stated range on total value while preserving internal pay structure. Be prepared to move to $160,000 base as the primary concession (top of band) and use signing bonus/equity and a 6-month review as the main tools to address any request above band."
+    },
+    "metadata": {
+      "agent_name": "Compensation Negotiation Agent",
+      "timestamp": "2026-02-26T00:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"recommended_offer\": {\n      \"base_salary\": 156000,\n      \"signing_bonus\": 10000,\n      \"equity_value\": 12000,\n      \"total_compensation\": 178000,\n      \"benefits_summary\": \"Comprehensive medical/dental/vision; 401(k) with company match; annual performance bonus eligibility (if applicable); generous PTO and paid holidays; flexible/hybrid work options (as role permits); home office/commuter support (as applicable); professional development budget; standard employee wellness benefits.\"\n    },\n    \"budget_constraints\": {\n      \"minimum_offer\": 140000,\n      \"maximum_offer\": 160000,\n      \"budget_band\": \"Base salary band $140,000-$160,000 (high-cost market)\"\n    },\n    \"negotiation_strategy\": {\n      \"opening_position\": \"Open with a base of $156,000 (credible in a high-cost market and close to expectations) plus a $10,000 signing bonus and meaningful equity to bridge toward the candidate\u2019s target while keeping base within band. Anchor on total compensation and growth path (performance review cycle, promotion criteria, and salary progression).\",\n      \"fallback_positions\": [\n        \"If the candidate insists on $160,000 base: move base to $160,000 and reduce signing bonus to $5,000 while maintaining equity ($12,000) to stay cost-controlled.\",\n        \"If the candidate pushes beyond band (e.g., $165,000 base): hold base at $160,000, increase signing bonus up to $15,000 (one-time) and/or increase equity value up to $18,000, paired with a 6-month comp review tied to defined milestones.\",\n        \"If the candidate prioritizes guaranteed cash: keep base at $158,000-$160,000 and shift more value into a larger signing bonus (up to $15,000) rather than increasing equity.\"\n      ],\n      \"non_monetary_incentives\": [\n        \"6-month compensation review tied to clear performance milestones\",\n        \"Title calibration (e.g., Senior Engineer II) if leveling supports it\",\n        \"Flexible/hybrid schedule or remote days (where feasible)\",\n        \"Professional development budget (courses, certifications, conferences)\",\n        \"Home office stipend or equipment of choice\",\n        \"Extra PTO days or a planned PTO grant after 6\u201312 months\",\n        \"Defined growth plan with promotion criteria and mentorship\"\n      ],\n      \"negotiation_levers\": [\n        \"One-time signing bonus (does not affect salary band compounding)\",\n        \"Equity grant size/refresh schedule\",\n        \"Level/title (if aligned with internal leveling)\",\n        \"Timing of performance/comp review (6 months vs annual cycle)\",\n        \"Start date flexibility and onboarding support\",\n        \"Scope/role design (tech lead opportunities, project ownership)\"\n      ]\n    },\n    \"counter_offer_scenarios\": [\n      {\n        \"scenario_name\": \"Candidate asks for $165,000 base\",\n        \"candidate_request\": 165000,\n        \"recommended_response\": \"Reaffirm excitement and explain base band maximum is $160,000 for this level in this market. Offer to meet at $160,000 base and bridge the gap with a one-time signing bonus and additional equity, plus a 6-month compensation review tied to agreed deliverables.\",\n        \"counter_offer_value\": 160000,\n        \"probability_of_acceptance\": 62\n      },\n      {\n        \"scenario_name\": \"Candidate asks for $160,000 base (top of band)\",\n        \"candidate_request\": 160000,\n        \"recommended_response\": \"Agree to $160,000 base contingent on closing quickly; keep equity strong and adjust signing bonus modestly. Emphasize total comp, impact, and near-term review cycle.\",\n        \"counter_offer_value\": 160000,\n        \"probability_of_acceptance\": 78\n      },\n      {\n        \"scenario_name\": \"Candidate asks for $155,000 base and higher signing bonus\",\n        \"candidate_request\": 155000,\n        \"recommended_response\": \"Accept $155,000 base and increase the signing bonus to close quickly (within policy), keeping equity intact. Position this as maximizing guaranteed first-year value while preserving long-term upside.\",\n        \"counter_offer_value\": 155000,\n        \"probability_of_acceptance\": 85\n      },\n      {\n        \"scenario_name\": \"Candidate asks to match expectations on total cash in year 1\",\n        \"candidate_request\": 165000,\n        \"recommended_response\": \"If they frame it as first-year cash, keep base within band (e.g., $158,000-$160,000) and use a one-time signing bonus to bring year-1 cash closer to their target, alongside a 6-month review for base adjustment based on performance.\",\n        \"counter_offer_value\": 160000,\n        \"probability_of_acceptance\": 72\n      }\n    ],\n    \"offer_letter_draft\": \"Hi [Candidate Name],\\n\\nWe\u2019re excited to extend an offer for the Senior Engineer position based in [Location]. We believe your experience and strengths will have an immediate impact on our team.\\n\\nOffer Summary:\\n\u2022 Position: Senior Engineer\\n\u2022 Base Salary: $156,000 per year (paid in accordance with our standard payroll schedule)\\n\u2022 Signing Bonus: $10,000 (paid in the first payroll cycle following your start date, subject to standard repayment terms if you leave within an agreed period)\\n\u2022 Equity: $12,000 in company equity (grant details, vesting schedule, and plan terms provided in the equity documents)\\n\u2022 Benefits: Comprehensive medical/dental/vision coverage, 401(k) with company match, paid time off and holidays, and professional development support, per company policies.\\n\\nWe\u2019re enthusiastic about the opportunity for you to join and grow with us. Please let us know if you\u2019d like to discuss any aspect of the offer\u2014our goal is to put together a package that works well for you and aligns with our compensation framework.\\n\\nSincerely,\\n[Your Name]\\n[Title]\\n[Company]\\n[Contact Information]\",\n    \"market_comparison\": {\n      \"market_average\": 160000,\n      \"percentile_rank\": \"50th-60th percentile for Senior Engineer in high-cost markets (base salary)\",\n      \"competitiveness\": \"At Market\"\n    },\n    \"risk_assessment\": \"Moderate risk: candidate expectations ($155k-$165k) slightly exceed the top of the base band. Risk is highest if the candidate anchors on $165k base rather than total compensation. Mitigation: lead with a near-top-of-band base, add a meaningful signing bonus and equity, and offer a 6-month comp review with explicit milestones. Ensure internal equity by keeping base within $140k-$160k and using one-time/variable components to close gaps.\",\n    \"recommendation\": \"Lead with $156,000 base + $10,000 signing bonus + $12,000 equity to land near the candidate\u2019s stated range on total value while preserving internal pay structure. Be prepared to move to $160,000 base as the primary concession (top of band) and use signing bonus/equity and a 6-month review as the main tools to address any request above band.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Compensation Negotiation Agent\",\n    \"timestamp\": \"2026-02-26T00:00:00Z\"\n  }\n}"
+}
